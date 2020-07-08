@@ -1,4 +1,4 @@
-Objective functions are one of the key part for optimization. Since the execution of trial is closely connected to collecting data and objective function computation, we combine the execution and objective function. All the objective functions are in [paropt/runner/parsl/lib.py](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/lib.py).
+Objective functions are one of the key part for optimization. Since the execution of trial is closely connected to collecting data and objective function computation, we combine the execution and objective function. All the objective functions are in [paropt/runner/parsl/lib.py](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/lib.py). The name of function could be different from the name in [paropt/runner/parsl/lib.py](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/lib.py). Please see the [init file](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/__init__.py).
 
 There are some examples for objective functions. We take [timeCommand](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/lib.py#L4) as an example. It is not necessary to follow the example, but some key points is necessary.
 ```python
@@ -43,4 +43,5 @@ TO customize an objective function, we need to create a function similar to the 
 1. the decoration `@python_app` to satisfy Parsl requirement
 2. keep the input same to example. i.e., `func(runConfig, **kwargs)`
 3. import necessary packages inside the function
-4. if we need to read result from scripts, one way is that let the scripts print the result to stdout and then read from stdout. some other way may include read from files.
+4. if we need to read result from scripts, one way is that let the scripts print the result to stdout and then read from stdout. Another way could be reading from files.
+5. modify [init file](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/__init__.py).
