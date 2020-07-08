@@ -1,4 +1,4 @@
-[ParslRunner](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/parsl_runner.py) is the central part of ParaOpt. It defines the main workflow, and invoke different parts, including optimizers and Parsl, to finish the whole experiment. About how to use it, please refer to [create Experiment and Runner](https://github.com/chaofengwu/VariOpt/wiki/Basic-Usage).
+[ParslRunner](https://github.com/chaofengwu/VariOpt/blob/master/paropt/runner/parsl/parsl_runner.py) is the central part of ParaOpt. It defines the main workflow, and invoke different parts, including optimizers and Parsl, to finish the whole experiment. About how to use it, please refer to [Basic Usage](https://github.com/chaofengwu/VariOpt/wiki/Basic-Usage).
 
 By running 
 `
