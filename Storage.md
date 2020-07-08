@@ -1,1 +1,1 @@
-To persist the results after running trials we need storage. Right now we support any database that SQLAlchemy can use. We could save the result locally or in AWSRDS. For examples, please see [creating experiment and runner](https://github.com/chaofengwu/VariOpt/wiki/Basic-Usage).
+To persist the results after running trials we need storage. Right now we support any database that SQLAlchemy can use. We could save the result locally or in AWSRDS. For examples, please see [Basic Usage](https://github.com/chaofengwu/VariOpt/wiki/Basic-Usage).
